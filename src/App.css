@@ -1,0 +1,74 @@
+/* Global styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  background-color: #003366;
+  padding: 10px 20px;
+  color: white;
+}
+
+.logo img {
+  height: 40px;
+  margin-right: 15px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  margin: 0;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* Header */
+.site-header {
+  text-align: center;
+  padding: 20px;
+  background-color: #f4f4f4;
+}
+
+main {
+  padding: 20px;
+}
+
+/* Employee section */
+#employee-list section {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+}
+
+#employee-list h4 {
+  margin-bottom: 8px;
+  color: #003366;
+}
+
+#employee-list ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #003366;
+  color: white;
+  margin-top: 20px;
+}
